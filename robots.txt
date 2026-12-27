@@ -1,0 +1,10 @@
+User-agent: AhrefsBot
+User-agent: AhrefsSiteAudit
+User-agent: MJ12bot
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://calgarysbestmovers.com/sitemap.xml
